@@ -158,8 +158,7 @@ Keep documentation true in the same change that changes behavior:
 - Change triggers, safe defaults, boundaries, or non-obvious agent guidance: update `SKILL.md` using
   `writing-skills`.
 - Change either root agent guide: make `AGENTS.md` and `CLAUDE.md` byte-identical in the same change.Keep `docs/` in its layout. Only `README.md`, `BRIEF.md`, and `CODEMAP.md` sit at its root; a home is
-added when there is a page for it and never left empty. Use the `structuring-project-docs` skill
-before adding a home, moving a page, or changing the shape of one. Ecosystem root files stay at the
+added when there is a page for it and never left empty. Ecosystem root files stay at the
 repository root, where consumers and tooling look for them.
 
 Update `docs/CODEMAP.md` when a count, a layer, or a file it names changes, and `docs/BRIEF.md` only
