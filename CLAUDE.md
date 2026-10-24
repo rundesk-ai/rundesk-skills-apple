@@ -22,8 +22,16 @@ Keep these sources of truth aligned with the shipped files and behavior.
 1. Read `docs/BRIEF.md` and `docs/CODEMAP.md` for what this is and where its parts are,
    then `README.md`, `ENVIRONMENTS.md`, and `RELEASING.md` when the task touches their contracts.
    Read every `SKILL.md`, reference, script, and test you will change before editing it.
-2. Inspect the skills supplied by the runtime and load the smallest complete set that applies. Use
-   `writing-skills` for `SKILL.md`, applicable runtime or testing guidance for code and tests,
+2. Load every skill the work calls for — all of them, in one pass, before editing; after a
+   compaction, load them again.
+
+   | The work | Load |
+   |---|---|
+   | A skill's instructions or references | `writing-skills` |
+   | A package's Python scripts | `using-python` |
+   | A catalog or package test, or any change in behavior | `testing-code` |
+
+   The table is the floor, not the list — the descriptions cover what it omits. Also load
    `naming-software-terms` for recurring or cross-layer terminology, and `managing-github` for
    pull requests or releases.
 3. Search before creating. Reuse or extend the package that already owns an Apple framework or
